@@ -1,0 +1,39 @@
+DATA:
+Number of students: 100
+Students who failed: 55
+Students who passed: 45
+
+First 10 students:
+  Absences 51 days -> PASS
+  Absences 14 days -> PASS
+  Absences 71 days -> FAIL
+  Absences 60 days -> FAIL
+  Absences 20 days -> PASS
+  Absences 74 days -> FAIL
+  Absences 74 days -> FAIL
+  Absences 23 days -> PASS
+  Absences  2 days -> PASS
+  Absences 21 days -> PASS
+
+TRAINING:
+  Epoch 0: Loss = 0.6931
+  Epoch 50: Loss = 0.4362
+  Epoch 100: Loss = 0.3930
+  Epoch 150: Loss = 0.3797
+
+TRAINING RESULTS:
+  Weight w (effect of absences): 1.9426
+  Bias b: 0.2844
+  Accuracy: 85.0%
+
+PREDICTIONS FOR NEW STUDENTS:
+  Absences  2 days -> Failure probability: 6.5% -> PASS
+  Absences  5 days -> Failure probability: 8.1% -> PASS
+  Absences 10 days -> Failure probability: 11.6% -> PASS
+  Absences 15 days -> Failure probability: 16.3% -> PASS
+  Absences 18 days -> Failure probability: 19.7% -> PASS
+  Absences 36 days -> Failure probability: 50.4% -> FAIL
+  Absences 44 days -> Failure probability: 65.7% -> FAIL
+  Absences 56 days -> Failure probability: 83.1% -> FAIL
+  Absences 69 days -> Failure probability: 93.2% -> FAIL
+  Absences 72 days -> Failure probability: 94.6% -> FAIL
